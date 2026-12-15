@@ -57,7 +57,7 @@ export const Hero = () => (
       id="download"
     >
       <a
-        href="https://play.google.com/store"
+        href="https://play.google.com/store/apps/details?id=com.harishanbalagan.hush&hl=en_IN"
         target="_blank"
         rel="noopener noreferrer"
         className="hover:opacity-80 transition-opacity duration-200"
