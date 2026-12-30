@@ -174,6 +174,126 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "samsung-notification-categories-one-ui",
+    title: "How to Enable and Manage Notification Categories on Samsung One UI",
+    metaTitle: "Enable Notification Categories on Samsung One UI (6/7/8)",
+    description:
+      "Samsung hides per-app notification categories by default in One UI. Learn how to turn them back on, mute promo alerts, and clean up channels faster with Hush.",
+    campaign: "guide_samsung_one_ui",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readTime: "4 min read",
+    summary:
+      "Samsung One UI hides granular notification channels behind an opt-in toggle. Turn on Manage notification categories for each app under Settings › Notifications › Advanced settings, then disable only marketing categories — or swipe through them faster in Hush.",
+    sections: [
+      {
+        heading:
+          "Why notification categories disappear on Samsung Galaxy phones",
+        answer:
+          "Starting with One UI 6.1, Samsung switched off the 'Notification categories' menu inside individual app notification settings by default, making it look like apps only have one all-or-nothing toggle.",
+        bullets: [
+          "The underlying Android notification channels still exist — Samsung simply hides the switches.",
+          "Re-enabling the setting restores per-channel controls for shopping, banking, and delivery apps immediately.",
+        ],
+      },
+      {
+        heading: "Step-by-step: Turn notification categories back on",
+        answer:
+          "Follow these four steps once on your Galaxy phone to unlock granular channel toggles across every app.",
+        steps: [
+          "Open Settings on your Samsung Galaxy phone.",
+          "Go to Notifications › Advanced settings.",
+          "Toggle on Manage notification categories for each app.",
+          "Open any noisy app's App info › Notifications › Notification categories to mute only Promotions or Offers.",
+        ],
+      },
+      {
+        heading: "Clean up Samsung channels faster with Hush",
+        answer:
+          "Even after unlocking categories, flipping switches across 50+ Galaxy apps takes hundreds of taps. Hush groups channels into Marketing, Social, Updates, Reminders, and Transactions as a swipeable card stack — and includes Samsung SeslSwitchBar automation support when you opt in.",
+        bullets: [
+          "Swipe left to silence marketing alerts while keeping OTPs, banking, and chat notifications intact.",
+          "All processing stays on-device with no account, no ads, and no analytics.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "oneplus-oxygenos-notification-channels",
+    title: "How to Stop Promotional Notifications on OnePlus (OxygenOS)",
+    metaTitle: "Stop Promotional Notifications on OnePlus OxygenOS",
+    description:
+      "Silence shopping, delivery, and system promo alerts on OnePlus OxygenOS without muting OTPs or calls — using notification channels and Hush.",
+    campaign: "guide_oneplus_oxygenos",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readTime: "3 min read",
+    summary:
+      "On OnePlus phones running OxygenOS, stop promotional alerts by disabling individual marketing notification channels inside App info › Notifications, and avoid silencing entire apps so OTPs and delivery updates keep coming through.",
+    sections: [
+      {
+        heading: "Where OnePlus notification channels live in OxygenOS",
+        answer:
+          "OxygenOS exposes Android's per-app notification channels inside each app's notification settings, alongside system promo toggles in apps like App Market or Theme Store.",
+        steps: [
+          "Long-press an annoying promotional notification in the OxygenOS shade.",
+          "Tap More settings (or Turn off notifications › select only the highlighted channel).",
+          "Switch off only promotional, deals, or recommendation channels — leave OTP, Security, and Messages enabled.",
+          "For OnePlus system apps, review their separate notification categories or mute non-critical channels.",
+        ],
+      },
+      {
+        heading: "What about locked channels OxygenOS won't turn off?",
+        answer:
+          "Certain system or mandatory service channels are locked by Android or OxygenOS so they cannot be disabled via a toggle. Hush detects locked channels during cleanup and separates them cleanly instead of miscounting them as silenced.",
+      },
+      {
+        heading: "Triage all OnePlus channels in one swipe session",
+        answer:
+          "Hush gathers channels locally, sorts them into Marketing, Social, Updates, Reminders, and Transactions, and lets you swipe left to silence clutter across dozens of apps — with dedicated OnePlus OxygenOS automation fixes built in.",
+      },
+    ],
+  },
+  {
+    slug: "hush-vs-buzzkill",
+    title: "Hush vs. BuzzKill: Which Android Notification App Should You Use?",
+    metaTitle: "Hush vs BuzzKill for Android Notifications (2026)",
+    description:
+      "An honest comparison of Hush and BuzzKill: rule-based notification automation vs. fast swipe-based notification channel cleanup on Android.",
+    campaign: "guide_hush_vs_buzzkill",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readTime: "4 min read",
+    summary:
+      "Choose BuzzKill if you want a deep custom rules engine (cooldowns, auto-reply, regex filters, batch summaries). Choose Hush if you just want a fast, 2-minute swipe cleanup that turns off noisy promotional notification channels at the source with zero rule writing.",
+    sections: [
+      {
+        heading: "The core difference: Rule engine vs. source-level cleanup",
+        answer:
+          "BuzzKill intercepts notifications as they arrive and applies custom if-then rules. Hush helps you clean up Android's native notification channel switches once, so promotional spam stops firing at the OS level.",
+        bullets: [
+          "BuzzKill excels at ongoing power-user automation (e.g., 'only vibrate once per minute in group chats', 'batch non-urgent alerts hourly').",
+          "Hush excels at fast initial decluttering: review every noisy channel as a card stack, keep OTPs and DMs, and mute marketing channels permanently.",
+          "Many users even pair them — use Hush once to kill promo spam at the channel level, then use rules only for nuanced chat behavior.",
+        ],
+      },
+      {
+        heading: "Privacy and pricing comparison",
+        answer:
+          "Both apps respect Android user privacy and avoid ad-supported tracking models, while offering simple one-time pricing instead of recurring subscriptions.",
+        bullets: [
+          "Hush: Free to download with 3 channel reviews per day; optional one-time purchase via Google Play Billing for unlimited reviews. 100% on-device, no ads, no account.",
+          "BuzzKill: Paid upfront one-time app on Google Play focused on privacy-friendly local rules.",
+        ],
+      },
+      {
+        heading: "Which one should you pick?",
+        answer:
+          "Pick Hush if you open your phone to dozens of promo alerts every day and want them permanently muted in minutes without learning a rule builder. Pick BuzzKill if you already love tweaking custom conditional rules, cooldown timers, and custom notification actions.",
+      },
+    ],
+  },
 ];
 
 export function getGuideBySlug(slug: string): Guide | undefined {
