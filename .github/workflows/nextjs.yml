@@ -66,7 +66,9 @@ jobs:
           key = os.environ["INDEXNOW_KEY"]
           sitemap_url = f"https://{host}/sitemap.xml"
 
-          with urllib.request.urlopen(sitemap_url, timeout=15) as resp:
+          headers = {"User-Agent": f"HushIndexNowBot/1.0 (+https://{host})"}
+          sitemap_req = urllib.request.Request(sitemap_url, headers=headers)
+          with urllib.request.urlopen(sitemap_req, timeout=15) as resp:
               sitemap_xml = resp.read().decode("utf-8")
 
           urls = re.findall(r"<loc>([^<]+)</loc>", sitemap_xml)
@@ -83,7 +85,7 @@ jobs:
           req = urllib.request.Request(
               "https://api.indexnow.org/indexnow",
               data=payload,
-              headers={"Content-Type": "application/json; charset=utf-8"},
+              headers={**headers, "Content-Type": "application/json; charset=utf-8"},
               method="POST",
           )
           try:
