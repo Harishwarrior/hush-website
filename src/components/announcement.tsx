@@ -6,9 +6,9 @@ export const Announcement = () => (
   <MotionContainer
     animation={{
       mode: "fadeIn",
-      delay: 0.2,
+      delay: 0,
       transition: "gentle",
-      duration: 1,
+      duration: 0.4,
     }}
     elementType="div"
     className="flex justify-center"

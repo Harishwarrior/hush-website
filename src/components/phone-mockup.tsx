@@ -6,9 +6,9 @@ export const PhoneMockup = () => (
   <MotionContainer
     animation={{
       mode: "fadeUp",
-      delay: 2.5,
+      delay: 0.25,
       transition: "gentle",
-      duration: 1.2,
+      duration: 0.6,
     }}
     elementType="div"
     className="flex justify-center px-4"
@@ -30,10 +30,13 @@ export const PhoneMockup = () => (
       <div className="absolute inset-0 w-full h-full">
         <video
           src="/hush-demo.mp4"
+          poster="/hush-demo-poster.jpg"
+          preload="metadata"
           autoPlay
           loop
           muted
           playsInline
+          aria-label="Hush app demo showing smart notification categorization"
           className="w-full h-full object-fill"
         />
       </div>

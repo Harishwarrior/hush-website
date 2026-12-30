@@ -1,7 +1,17 @@
+import type { Metadata } from "next";
 import { Background } from "@/components/background";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { PrivacyPolicy } from "@/components/privacy-policy";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description:
+    "Learn how Hush handles notification data, privacy, and optional diagnostics on Android.",
+  alternates: {
+    canonical: "/privacy",
+  },
+};
 
 export default function PrivacyPage() {
   return (

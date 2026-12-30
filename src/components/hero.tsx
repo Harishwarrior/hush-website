@@ -8,20 +8,11 @@ export const Hero = () => (
     id="features"
     className="flex flex-col items-center text-center gap-8"
   >
-    <MotionContainer
-      animation={{
-        mode: ["filterBlurIn", "fadeIn"],
-        delay: 0.5,
-        transition: "gentle",
-        duration: 1.2,
-      }}
-      elementType="h1"
-      className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight max-w-4xl leading-tight"
-    >
+    <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight max-w-4xl leading-tight">
       Silence the Noise,
       <br />
-      Keep What Matters 🔔
-    </MotionContainer>
+      Keep What Matters <span aria-hidden="true">🔔</span>
+    </h1>
 
     <div className="flex flex-col gap-4">
       {features.map((feature, i) => (
@@ -29,16 +20,18 @@ export const Hero = () => (
           key={feature.title}
           animation={{
             mode: "fadeUp",
-            delay: 1.5 + i * 0.15,
+            delay: 0.08 + i * 0.06,
             transition: "gentle",
-            duration: 0.8,
+            duration: 0.5,
           }}
           elementType="div"
           className="flex items-center gap-3 text-left max-w-md"
         >
-          <span className="text-2xl">{feature.icon}</span>
+          <span className="text-2xl" aria-hidden="true">
+            {feature.icon}
+          </span>
           <div>
-            <h3 className="font-semibold text-foreground">{feature.title}</h3>
+            <h2 className="font-semibold text-foreground">{feature.title}</h2>
             <p className="text-sm text-muted">{feature.description}</p>
           </div>
         </MotionContainer>
@@ -48,9 +41,9 @@ export const Hero = () => (
     <MotionContainer
       animation={{
         mode: "fadeUp",
-        delay: 2,
+        delay: 0.2,
         transition: "gentle",
-        duration: 1,
+        duration: 0.5,
       }}
       elementType="div"
       className="flex flex-col items-center gap-3"
