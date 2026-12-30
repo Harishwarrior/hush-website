@@ -1,6 +1,25 @@
 import Link from "next/link";
 import { SUPPORT_EMAIL } from "@/lib/play-store";
 
+const communityLinks = [
+  {
+    label: "AlternativeTo",
+    href: "https://alternativeto.net/software/hush-clean-up-notifications/about/",
+  },
+  {
+    label: "Hacker News",
+    href: "https://news.ycombinator.com/item?id=51119417",
+  },
+  {
+    label: "r/SideProject",
+    href: "https://www.reddit.com/r/SideProject/comments/1yxbo2x/i_built_an_android_app_that_lets_you_swipe_away/",
+  },
+  {
+    label: "r/droidappshowcase",
+    href: "https://www.reddit.com/r/droidappshowcase/comments/1yxbpbq/dev_hush_clean_up_android_notification_channels/",
+  },
+];
+
 export const Footer = () => (
   <footer className="w-full py-10 px-4 text-center text-sm text-muted border-t border-foreground/5">
     <div className="flex flex-col gap-4 max-w-4xl mx-auto">
@@ -27,6 +46,20 @@ export const Footer = () => (
         >
           Support
         </a>
+      </div>
+      <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+        <span className="font-medium text-foreground">Community:</span>
+        {communityLinks.map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-foreground transition-colors"
+          >
+            {item.label}
+          </a>
+        ))}
       </div>
     </div>
   </footer>

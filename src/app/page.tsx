@@ -30,6 +30,11 @@ const jsonLd = {
     "@type": "Person",
     name: "Harish Anbalagan",
   },
+  sameAs: [
+    "https://play.google.com/store/apps/details?id=com.harishanbalagan.hush",
+    "https://github.com/Harishwarrior/hush-website",
+    "https://alternativeto.net/software/hush-clean-up-notifications/about/",
+  ],
   featureList: [
     "Swipe-based Android notification channel review",
     "Automatic categorization: Marketing, Social, Updates, Reminders, Transactions",
