@@ -51,3 +51,45 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 07b3fbbb528efc20f63d42736f7a5968
+          SITE_HOST: hush.harishanbalagan.com
+        run: |
+          sleep 10
+          python3 - << 'EOF'
+          import json, os, re, urllib.request, urllib.error
+
+          host = os.environ["SITE_HOST"]
+          key = os.environ["INDEXNOW_KEY"]
+          sitemap_url = f"https://{host}/sitemap.xml"
+
+          with urllib.request.urlopen(sitemap_url, timeout=15) as resp:
+              sitemap_xml = resp.read().decode("utf-8")
+
+          urls = re.findall(r"<loc>([^<]+)</loc>", sitemap_xml)
+          if not urls:
+              raise RuntimeError("No <loc> URLs found in sitemap.xml")
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": f"https://{host}/{key}.txt",
+              "urlList": urls,
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  print(f"IndexNow responded {resp.status} for {len(urls)} URLs")
+          except urllib.error.HTTPError as e:
+              print(f"IndexNow returned HTTP {e.code}: {e.read().decode('utf-8', 'replace')}")
+              raise
+          EOF
