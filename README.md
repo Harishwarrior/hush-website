@@ -1,23 +1,24 @@
-# Hush — Silence the Noise, Keep What Matters 🔔
+# Hush — Clean Up Android Notifications 🔔
 
-Hush is a privacy-first notification management application for Android that helps you filter out the noise and focus on what truly matters.
+Official website for **Hush**, a privacy-first Android notification manager that helps you silence promotional alerts and noisy notification channels while keeping OTPs, direct messages, and delivery updates.
+
+- **Website:** [https://hush.harishanbalagan.com](https://hush.harishanbalagan.com/?utm_source=github&utm_medium=readme&utm_campaign=hush_website)
+- **Google Play:** [Hush - Clean up notifications](https://play.google.com/store/apps/details?id=com.harishanbalagan.hush&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dhush_website)
+- **Guides:** [Android Notification Guides](https://hush.harishanbalagan.com/guides)
+- **Privacy Policy:** [hush.harishanbalagan.com/privacy](https://hush.harishanbalagan.com/privacy)
 
 ## Features
 
-- **Smart Categorization**: Automatically filters and categorizes your notifications on-device.
-- **Privacy-First**: No data collection, no accounts, and no tracking. All notification processing happens locally.
-- **Interactive Mockup**: A custom-built OnePlus 6T device frame showcasing the application's core workflow.
-- **Modern Design**: Built with high-performance animations and a clean, accessible interface.
-
-## Privacy
-
-Privacy is the foundation of Hush. We do not collect, store, or share any personal data or notification content. Read our full [Privacy Policy](/privacy) for more details.
+- **Automatic Channel Categorization:** Sorts Android notification channels into Marketing, Social, Updates, Reminders, and Transactions.
+- **Swipe-Based Card Review:** Swipe left to silence promo spam, swipe right to keep what matters.
+- **100% On-Device & Private:** No account, no ads, no analytics or tracking, and zero notification content sent to any server.
+- **Optional Automation:** Uses Android's AccessibilityService only when you explicitly start automated channel cleanup.
 
 ## Support
 
-For any questions, feedback, or support inquiries, please reach out to us at [harishanbalagandev@gmail.com](mailto:[harishanbalagandev@gmail.com]).
+For questions, feedback, or support inquiries, email [harishanbalagandev@gmail.com](mailto:harishanbalagandev@gmail.com).
 
 ---
 
-© 2026 Hush. Built with care for a quieter digital life.
+© 2026 Hush by Harish Anbalagan.
 The code in this repository (the landing page) is distributed under the MIT License.
