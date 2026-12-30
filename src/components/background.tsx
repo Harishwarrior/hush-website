@@ -1,16 +1,6 @@
-"use client";
-
-import { MotionContainer } from "motion-provider";
-
 export const Background = () => (
-  <MotionContainer
-    animation={{
-      mode: "fadeIn",
-      delay: 0.5,
-      transition: "gentle",
-      duration: 2,
-    }}
-    elementType="div"
+  <div
+    aria-hidden="true"
     className="absolute inset-0 -z-20"
     style={{
       background:

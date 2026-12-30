@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { SITE_URL } from "@/lib/play-store";
 import "./globals.css";
 
 const inter = Inter({
@@ -9,46 +10,47 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hush.harishanbalagan.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Hush - Smart Notification Management for Android",
+    default: "Hush - Clean Up Android Notifications & Silence Spam",
     template: "%s | Hush",
   },
   description:
-    "Silence the noise, keep what matters. Hush intelligently filters, categorizes, and manages your Android notifications. Free on Google Play with no account required.",
+    "Silence noisy promotional notifications while keeping OTPs, messages, and reminders. Hush groups Android notification channels into swipeable cards — 100% on-device, no ads, no account.",
   keywords: [
     "Hush",
+    "Hush Clean up notifications",
     "Android notification manager",
-    "notification filter",
-    "smart notifications",
-    "silence notifications",
+    "Android notification channels",
+    "silence promotional notifications Android",
+    "stop spam notifications Android",
+    "notification cleaner Android",
     "digital wellbeing",
-    "notification organizer",
   ],
   alternates: {
-    canonical: "/",
+    canonical: `${SITE_URL}/`,
   },
   openGraph: {
     type: "website",
-    url: "https://hush.harishanbalagan.com",
+    url: `${SITE_URL}/`,
     siteName: "Hush",
-    title: "Hush - Smart Notification Management for Android",
+    title: "Hush - Clean Up Android Notifications & Silence Spam",
     description:
-      "Silence the noise, keep what matters. Hush intelligently filters, categorizes, and manages your Android notifications.",
+      "Review noisy Android notification channels as swipeable cards. Keep OTPs and important messages, silence marketing spam — 100% on-device with no ads or account.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Hush - Smart Notification Management for Android",
+        alt: "Hush - Clean Up Android Notifications",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hush - Smart Notification Management for Android",
+    title: "Hush - Clean Up Android Notifications & Silence Spam",
     description:
-      "Silence the noise, keep what matters. Hush intelligently filters, categorizes, and manages your Android notifications.",
+      "Review noisy Android notification channels as swipeable cards. Keep OTPs and important messages, silence marketing spam — 100% on-device.",
     images: ["/og-image.png"],
   },
 };

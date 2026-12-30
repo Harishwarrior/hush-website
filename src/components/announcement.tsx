@@ -1,31 +1,20 @@
-"use client";
-
-import { MotionContainer } from "motion-provider";
+import { PlayStoreLink } from "@/components/play-store-link";
 
 export const Announcement = () => (
-  <MotionContainer
-    animation={{
-      mode: "fadeIn",
-      delay: 0,
-      transition: "gentle",
-      duration: 0.4,
-    }}
-    elementType="div"
-    className="flex justify-center"
-  >
-    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-foreground/10 bg-surface/50 backdrop-blur-sm">
+  <div className="flex justify-center">
+    <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-full border border-foreground/10 bg-surface/70 backdrop-blur-sm">
       <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-foreground text-white">
-        New
+        Free
       </span>
       <span className="text-sm text-muted">
-        Smart notification categorization is here.
+        Clean up Android notification channels in minutes.
       </span>
-      <a
-        href="#features"
+      <PlayStoreLink
+        campaign="announcement_bar"
         className="text-sm font-medium text-foreground hover:text-muted transition-colors duration-200"
       >
-        Try it Now →
-      </a>
+        Get on Play →
+      </PlayStoreLink>
     </div>
-  </MotionContainer>
+  </div>
 );

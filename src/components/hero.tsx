@@ -1,6 +1,5 @@
-"use client";
-
-import { MotionContainer } from "motion-provider";
+import { PlayStoreLink } from "@/components/play-store-link";
+import { PlayStoreQr } from "@/components/play-store-qr";
 import { features } from "@/constants/features";
 
 export const Hero = () => (
@@ -14,58 +13,51 @@ export const Hero = () => (
       Keep What Matters <span aria-hidden="true">🔔</span>
     </h1>
 
+    <p className="text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
+      <strong>Hush — Clean up notifications</strong> helps you mute promotional
+      alerts and spammy Android notification channels without blocking OTPs,
+      direct messages, or delivery updates.
+    </p>
+
     <div className="flex flex-col gap-4">
-      {features.map((feature, i) => (
-        <MotionContainer
+      {features.map((feature) => (
+        <div
           key={feature.title}
-          animation={{
-            mode: "fadeUp",
-            delay: 0.08 + i * 0.06,
-            transition: "gentle",
-            duration: 0.5,
-          }}
-          elementType="div"
-          className="flex items-center gap-3 text-left max-w-md"
+          className="flex items-start gap-3 text-left max-w-lg"
         >
-          <span className="text-2xl" aria-hidden="true">
+          <span className="text-2xl leading-none mt-0.5" aria-hidden="true">
             {feature.icon}
           </span>
           <div>
             <h2 className="font-semibold text-foreground">{feature.title}</h2>
-            <p className="text-sm text-muted">{feature.description}</p>
+            <p className="text-sm text-muted leading-relaxed">
+              {feature.description}
+            </p>
           </div>
-        </MotionContainer>
+        </div>
       ))}
     </div>
 
-    <MotionContainer
-      animation={{
-        mode: "fadeUp",
-        delay: 0.2,
-        transition: "gentle",
-        duration: 0.5,
-      }}
-      elementType="div"
-      className="flex flex-col items-center gap-3"
-      id="download"
-    >
-      <a
-        href="https://play.google.com/store/apps/details?id=com.harishanbalagan.hush&hl=en_IN"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="hover:opacity-80 transition-opacity duration-200"
-      >
-        {/* biome-ignore lint/performance/noImgElement: static export, next/image optimisation unavailable */}
-        <img
-          src="/google-play-badge.svg"
-          alt="Get it on Google Play"
-          width={180}
-          height={54}
-        />
-      </a>
+    <div className="flex flex-col items-center gap-4" id="download">
+      <div className="flex flex-col md:flex-row items-center justify-center gap-5">
+        <PlayStoreLink
+          campaign="hero_cta"
+          className="hover:opacity-85 transition-opacity duration-200"
+          ariaLabel="Download Hush - Clean up notifications on Google Play"
+        >
+          {/* biome-ignore lint/performance/noImgElement: static export, next/image optimisation unavailable */}
+          <img
+            src="/google-play-badge.svg"
+            alt="Get it on Google Play"
+            width={200}
+            height={60}
+          />
+        </PlayStoreLink>
+        <PlayStoreQr />
+      </div>
       <p className="text-sm text-muted">
-        Free on Android. No account required.
+        Free on Android. No account required. No ads. 100% on-device.
       </p>
-    </MotionContainer>
+    </div>
   </section>
 );

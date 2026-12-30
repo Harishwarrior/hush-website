@@ -1,5 +1,5 @@
 export const navLinks = [
-  { label: "Home", href: "/#home" },
   { label: "Features", href: "/#features" },
+  { label: "Guides", href: "/guides" },
   { label: "Privacy", href: "/privacy" },
 ];

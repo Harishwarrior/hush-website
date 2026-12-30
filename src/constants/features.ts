@@ -1,20 +1,20 @@
 export const features = [
   {
-    icon: "🔍",
-    title: "Smart Filtering",
-    description:
-      "Automatically filters out noise and keeps important notifications front and center.",
-  },
-  {
     icon: "📂",
-    title: "Intelligent Categorization",
+    title: "Automatic Channel Categorization",
     description:
-      "Groups your notifications by type so you never miss what matters.",
+      "Groups Android notification channels into Marketing, Social, Updates, Reminders, and Transactions so promotional spam stands out immediately.",
   },
   {
     icon: "👆",
-    title: "Swipe to Manage",
+    title: "Swipe-Based Card Review",
     description:
-      "Effortlessly manage notifications with intuitive swipe gestures.",
+      "Shows noisy channels as a fast card stack — swipe left to silence marketing alerts, swipe right to keep OTPs, messages, and reminders.",
+  },
+  {
+    icon: "🔒",
+    title: "100% On-Device & Private",
+    description:
+      "All processing happens locally on your Android phone. No account, no ads, no tracking, and zero notification content sent to any server.",
   },
 ];

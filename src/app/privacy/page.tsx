@@ -3,13 +3,38 @@ import { Background } from "@/components/background";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
 import { PrivacyPolicy } from "@/components/privacy-policy";
+import { SITE_URL } from "@/lib/play-store";
+
+const title = "Privacy Policy";
+const description =
+  "Learn how Hush handles Android notification channels on-device, with zero data collection, no ads, no accounts, and optional Crashlytics diagnostics.";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description:
-    "Learn how Hush handles notification data, privacy, and optional diagnostics on Android.",
+  title,
+  description,
   alternates: {
     canonical: "/privacy",
+  },
+  openGraph: {
+    type: "article",
+    url: `${SITE_URL}/privacy`,
+    siteName: "Hush",
+    title: `${title} | Hush`,
+    description,
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Hush Privacy Policy",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${title} | Hush`,
+    description,
+    images: ["/og-image.png"],
   },
 };
 

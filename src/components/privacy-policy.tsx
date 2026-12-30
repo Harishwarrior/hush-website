@@ -1,6 +1,5 @@
-"use client";
-
-import { MotionContainer } from "motion-provider";
+import { PlayStoreLink } from "@/components/play-store-link";
+import { SUPPORT_EMAIL } from "@/lib/play-store";
 
 const policies = [
   {
@@ -45,27 +44,17 @@ const policies = [
   },
   {
     title: "Open & Transparent",
-    description:
-      "Have questions about our privacy practices? Email harishanbalagandev@gmail.com. We believe in full transparency.",
+    description: `Have questions about our privacy practices? Email ${SUPPORT_EMAIL}. We believe in full transparency.`,
   },
 ];
 
 export const PrivacyPolicy = () => (
-  <section id="privacy" className="w-full max-w-4xl mx-auto py-20 px-4">
-    <MotionContainer
-      animation={{
-        mode: "fadeIn",
-        delay: 0.2,
-        transition: "gentle",
-        duration: 1,
-      }}
-      elementType="div"
-      className="flex flex-col gap-10"
-    >
+  <section id="privacy" className="w-full max-w-4xl mx-auto py-12 px-4">
+    <div className="flex flex-col gap-10">
       <div className="text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
+        <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
           Privacy Policy
-        </h2>
+        </h1>
         <p className="mt-3 text-muted text-base max-w-xl mx-auto">
           Your privacy is not just a feature — it is the foundation Hush is
           built on.
@@ -76,11 +65,11 @@ export const PrivacyPolicy = () => (
         {policies.map((policy) => (
           <div
             key={policy.title}
-            className="rounded-2xl border border-foreground/10 bg-surface/50 p-5"
+            className="rounded-2xl border border-foreground/10 bg-surface/60 p-5"
           >
-            <h3 className="font-semibold text-foreground mb-1">
+            <h2 className="font-semibold text-foreground mb-1">
               {policy.title}
-            </h3>
+            </h2>
             <p className="text-sm text-muted leading-relaxed">
               {policy.description}
             </p>
@@ -88,10 +77,34 @@ export const PrivacyPolicy = () => (
         ))}
       </div>
 
+      <div className="rounded-2xl border border-foreground/10 bg-white p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+        <div>
+          <h2 className="text-lg font-semibold text-foreground">
+            Ready to silence noisy channels privately?
+          </h2>
+          <p className="text-sm text-muted mt-1">
+            Free on Android. No account, no ads, and all notification processing
+            stays on your device.
+          </p>
+        </div>
+        <PlayStoreLink
+          campaign="privacy_cta"
+          className="shrink-0 hover:opacity-85 transition-opacity"
+        >
+          {/* biome-ignore lint/performance/noImgElement: static export, next/image optimisation unavailable */}
+          <img
+            src="/google-play-badge.svg"
+            alt="Get Hush on Google Play"
+            width={168}
+            height={50}
+          />
+        </PlayStoreLink>
+      </div>
+
       <p className="text-xs text-muted text-center">
         Last updated: October 2026. This policy applies to the Hush Android
-        application.
+        application (com.harishanbalagan.hush) by Harish Anbalagan.
       </p>
-    </MotionContainer>
+    </div>
   </section>
 );
