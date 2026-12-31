@@ -3,6 +3,10 @@ import { SUPPORT_EMAIL } from "@/lib/play-store";
 
 const communityLinks = [
   {
+    label: "X",
+    href: "https://x.com/theflutterboi/status/2138266467502284845",
+  },
+  {
     label: "AlternativeTo",
     href: "https://alternativeto.net/software/hush-clean-up-notifications/about/",
   },

@@ -29,6 +29,7 @@ const jsonLd = {
   author: {
     "@type": "Person",
     name: "Harish Anbalagan",
+    sameAs: ["https://x.com/theflutterboi", "https://github.com/Harishwarrior"],
   },
   sameAs: [
     "https://play.google.com/store/apps/details?id=com.harishanbalagan.hush",
